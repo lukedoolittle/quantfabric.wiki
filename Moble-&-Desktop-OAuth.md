@@ -1,4 +1,5 @@
 # OAuth Authorization w/ Mobile or Desktop
+By default `OAuth1App` and `OAuth2App` use an embedded browser (`WebView` on Android, `UIWebView` on iOS, `WebView` on UWP) to complete the oauth workflow. To use a dedicated system browser see the section on [Dedicated Mobile Browsers](#advanced_dedicated_browser).
 ## <a name="oauth1_app"></a> OAuth1
 When creating your app with the resource provider use localhost as the callback uri with an uncommon port number. For example `http://localhost:33533/twitter`
 
@@ -61,4 +62,15 @@ The 'code' workflow can also be used in the event a long lived access token is d
 			.ConfigureAwait(false);
     }
 
-By default `OAuth1App` and `OAuth2App` use an embedded browser (`WebView` on Android, `UIWebView` on iOS, `WebView` on UWP) to complete the oauth workflow. To use a dedicated system browser see the section on [Dedicated Mobile Browsers](#advanced_dedicated_browser).
+## <a name="oauth2_refresh"></a> OAuth2 Refresh Token
+If the authentication provider has an access token that expires and provides a refresh token (see [list of OAuth2 providers](#oauth2_providers)), that refresh token can be exchanged for a new, valid access token:
+
+    OAuth2Credentials googleCredentials = CREDENTIALS_I_GOT_EARLIER;
+
+    if (googleCredentials.IsTokenExpired)
+    {
+        googleCredentials = await new OAuth2Refresh<Google>()
+                                        .RefreshCredentialsAsync(
+                                            expiredToken)
+                                        .ConfigureAwait(false);
+    }
