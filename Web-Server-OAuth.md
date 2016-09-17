@@ -96,3 +96,16 @@ To handle the callback to your server (assume this callback is an endpoint `Face
         //you've got the credentials!
         return RedirectToAction("SOMEREDIRECTPAGE"); 
     }
+
+## <a name="oauth2_refresh"></a> OAuth2 Refresh Token
+If the authentication provider has an access token that expires and provides a refresh token (see [list of OAuth2 providers](#oauth2_providers)), that refresh token can be exchanged for a new, valid access token:
+
+    OAuth2Credentials googleCredentials = CREDENTIALS_I_GOT_EARLIER;
+
+    if (googleCredentials.IsTokenExpired)
+    {
+        googleCredentials = await new OAuth2Refresh<Google>()
+                                        .RefreshCredentialsAsync(
+                                            expiredToken)
+                                        .ConfigureAwait(false);
+    }
