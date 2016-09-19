@@ -5,4 +5,5 @@
 * [OAuth Desktop / Mobile Examples](https://github.com/lukedoolittle/quantfabric/wiki/Moble-&-Desktop-OAuth)
 * [Bluetooth / SMS / GPS Examples](https://github.com/lukedoolittle/quantfabric/wiki/Embedded-Sensors)
 * [Requesting Data](https://github.com/lukedoolittle/quantfabric/wiki/Requests)
+* [Code Generation](https://github.com/lukedoolittle/quantfabric/wiki/Code-Generation)
 * [Advanced Topics](https://github.com/lukedoolittle/quantfabric/wiki/Advanced)
