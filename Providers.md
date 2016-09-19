@@ -2,6 +2,7 @@
 * Twitter
 * Fatsecret
 * Withings
+* Tumblr
 
 ## <a name="oauth2_providers"></a> List of OAuth2 Providers
 * Facebook (token expires, no refresh token provided)
@@ -34,6 +35,7 @@
 * FoursquareTip
 * GoogleGmail
 * GoogleGmailMetadata
+* GoogleProfile
 * LinkedinPersonal
 * LinkedinUpdate
 * RescuetimeAnalyticData
@@ -53,6 +55,7 @@
 * WithingsWeighin
 * InstagramLikes
 * PinterestLikes
+* TumblrLikes
 * [Create a Request](#advanced_request)
 
 ## Provider Specific Notes
