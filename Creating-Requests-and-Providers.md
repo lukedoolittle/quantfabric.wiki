@@ -20,9 +20,7 @@ To create a new OAuth2 provider inherit from `OAuth2ResourceProvider` and fill i
 
 To create a new OAuth request for a protected resource inherit from `OAuthRequest` and fill in the appropriate fields.
  
-* Add any scopes that are required to complete the request to the `RequiredScopes` property
-* To add an additional parameter to the request, add a property and decorate with the `Name` attribute, specifying the key for the parameter, and `ParameterType` specifying where the parameter should appear in the request (querystring, path of the url, header)
-
+Add any scopes that are required to complete the request to the `RequiredScopes` property. To add an additional parameter to the request, add a property and decorate with the `Name` attribute, specifying the key for the parameter, and `ParameterType` specifying where the parameter should appear in the request (querystring, path of the url, header)
 
     public class SampleOAuthRequest : OAuthRequest
     {
@@ -30,6 +28,7 @@ To create a new OAuth request for a protected resource inherit from `OAuthReques
         public override string Path => "SOME_PATH";
         public override string HttpMethod => "GET";
         public override List<String> RequiredScopes => new List<String> { "SOME_SCOPE" };
+
         [Name("since")]
         [ParameterType(RequestParameterTypeEnum.Query)]
         public string Since { get; set; }
