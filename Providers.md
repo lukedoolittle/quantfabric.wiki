@@ -67,3 +67,4 @@ Similar to Rescuetime above Pinterest requires an HTTPS endpoint and thus you ha
 
 ### <a name="google"></a> Google
 When creating credentials for a dedicated browser create a "OAuth client Id" for the "iOS" app type. In the "bundle name" field enter the scheme you have set for your callback. When instantiating the `OAuth2App` class your callback uri should only contain one / after the scheme, not two. For example if you put `myapp` as your bundle name in the credential configuration, then your callback uri should look like `myapp:/something/`.
+If using Google Analytics with a service account, the service account Id (an email of the form *.gserviceaccount.com) must be added to the Google Analytics profile permissions at the property level before any requests can be made (see [this Stack Overflow post](http://stackoverflow.com/questions/12837748/analytics-google-api-error-403-user-does-not-have-any-google-analytics-account))
