@@ -3,6 +3,7 @@
 * [Creating Requests and Providers](https://github.com/lukedoolittle/quantfabric/wiki/Creating-Requests-and-Providers)
 * [OAuth Web Server Examples](https://github.com/lukedoolittle/quantfabric/wiki/Web-Server-OAuth)
 * [OAuth Desktop / Mobile Examples](https://github.com/lukedoolittle/quantfabric/wiki/Moble-&-Desktop-OAuth)
+* [OAuth Client Only Examples](https://github.com/lukedoolittle/quantfabric/wiki/OAuth-Client-Only-Access)
 * [Bluetooth / SMS / GPS Examples](https://github.com/lukedoolittle/quantfabric/wiki/Embedded-Sensors)
 * [Requesting Data](https://github.com/lukedoolittle/quantfabric/wiki/Requests)
 * [Code Generation](https://github.com/lukedoolittle/quantfabric/wiki/Code-Generation)
