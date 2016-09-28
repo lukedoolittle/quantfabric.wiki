@@ -4,7 +4,7 @@ If you are working in an environment with multiple servers and you do not use st
 To obtain the redirect url for authorization on the resource providers server:
 
     string consumerKey = "YOUR CONSUMER KEY";
-    string consumerSecret = "YOUR CONSUMER SECRET"
+    string consumerSecret = "YOUR CONSUMER SECRET";
     string callbackUri = "HTTP://YOURCALLBACKURI";
     
     OAuth1Web<Twitter> oauth = new OAuth1Web<Twitter>(
