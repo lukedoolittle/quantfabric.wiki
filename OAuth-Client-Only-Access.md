@@ -23,7 +23,7 @@ To obtain an access token when the owner of the application is also the owner of
         .GetCredentialsAsync()
         .ConfigureAwait(false);
 
-Note that the private key is passed in as a string. A .p12 file can be converted into a private key file using the following command on a linux system, or Windows 10 bash prompt
+The private key is passed in as a string. A p12 file can be converted into a private key file using the following command on a linux system, or Windows 10 bash prompt
 
     openssl pkcs12 -in NAME_OF_P12_FILE.p12 -nodes -nocerts -out privateKey.pem
 
