@@ -39,7 +39,7 @@ To handle the callback to your server (assume this callback is an endpoint `Twit
 			.ParseAndValidateCallback(url, userId);
     		
         OAuth1Credentials credentials = await oauth
-			.GetAccessTokenAsync(intermediateCredentials,userId)
+			.GetAccessTokenAsync(intermediateCredentials, userId)
 			.ConfigureAwait(false);
 		
         //you've got the credentials!
@@ -90,7 +90,7 @@ To handle the callback to your server (assume this callback is an endpoint `Face
 			.ParseAndValidateCallback(url, userId);
 		
         OAuth2Credentials credentials = await oauth
-			.GetAccessTokenAsync(intermediateCredentials)
+			.GetAccessTokenAsync(intermediateCredentials, clientSecret)
 			.ConfigureAwait(false);
 		
         //you've got the credentials!
@@ -100,7 +100,7 @@ To handle the callback to your server (assume this callback is an endpoint `Face
 ## <a name="oauth2_refresh"></a> OAuth2 Refresh Token
 If the authentication provider has an access token that expires and provides a refresh token (see [list of OAuth2 providers](#oauth2_providers)), that refresh token can be exchanged for a new, valid access token:
 
-    OAuth2Credentials googleCredentials = CREDENTIALS_I_GOT_EARLIER;
+    OAuth2Credentials googleCredentials = "CREDENTIALS_I_GOT_EARLIER";
 
     if (googleCredentials.IsTokenExpired)
     {
