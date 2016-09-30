@@ -11,8 +11,9 @@ To obtain the redirect url for authorization on the resource providers server:
 		consumerKey, 
 		consumerSecret, 
 		callbackUri);
-	
-    string userId = "SOMEUSERID";  //some unique identifier stored in a cookie or session state
+
+    //some unique identifier stored in a cookie or session state
+    string userId = "SOMEUSERID";  
     
     Uri twitterLoginEndpoint = await oauth
 		.GetAuthorizationUriAsync(userId)
@@ -55,8 +56,9 @@ To obtain the redirect url for authorization on the resource providers server:
     OAuth2Web<Facebook> oauth = new OAuth2Web<Facebook>(
 		clientId,  
 		callbackUri);
-        
-    string userId = "SOMEUSERID";  //some unique identifier stored in a cookie or session state
+
+    //some unique identifier stored in a cookie or session state
+    string userId = "SOMEUSERID";  
     
     Uri facebookLoginEndpoint = await oauth
 		.GetAuthorizationUriAsync(userId)
