@@ -39,7 +39,7 @@ To handle the callback to your server (assume this callback is an endpoint `Twit
 			.ParseAndValidateCallback(url, userId);
     		
         OAuth1Credentials credentials = await oauth
-			.GetAccessTokenAsync(intermediateCredentials)
+			.GetAccessTokenAsync(intermediateCredentials,userId)
 			.ConfigureAwait(false);
 		
         //you've got the credentials!
