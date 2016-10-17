@@ -98,7 +98,7 @@ In some mobile device situations a dedicated browser (Chrome on Android, Safari 
       }
         
 ### <a name="advanced_security"></a> Creating your own security parameter repository
-During the OAuth2 workflow a `InMemoryCryptographicParameterRepository` object is used to store the "state" parameter that is round-tripped to the resource provider. This implementation stores the generated parameters in a static variable in the current app domain. This is problematic in a multi-server scenario without sticky sessions. To remedy this create an implementation of `ICryptographicParameterRepository` that utilizes some other mechanism of storing the parameters (database session cache, cookies, etc). For example:
+During an oauth workflow a `InMemoryCryptographicParameterRepository` object is used to store parameters exchanged with the resource provider for security reasons (the "state" parameter for OAuth2, and "oauth_token" and "oauth_secret" for OAuth1). This implementation stores the generated parameters in a static variable in the current app domain. This is problematic in a multi-server scenario without sticky sessions. To remedy this create an implementation of `ICryptographicParameterRepository` that utilizes some other mechanism of storing the parameters (database session cache, cookies, etc). For example:
 
     public class CookieCryptographicParameterRepository : 
         ICryptographicParameterRepository
@@ -150,20 +150,31 @@ During the OAuth2 workflow a `InMemoryCryptographicParameterRepository` object i
         }
     }
 
-When creating an instance of `OAuth2WebFacade`, pass an instance of the repository to `OAuthSecurityStrategy` and then into the facade:
+When creating an instance of `OAuth1Web` or `OAuth2Web`, pass an instance of the repository to `OAuthSecurityStrategy` and then into the facade:
 
 	string clientId = "YOUR CLIENT ID";
-	string clientSecret = "YOUR CLIENT SECRET";
 	string callbackUri = "HTTP://YOURCALLBACKURI";
-	string userId = "SOMEUSERID";
 	OAuthSecurityStrategy strategy = new OAuthSecurityStrategy(
                         new CookieCryptographicParameterRepository(
 	                        HttpContext.Response.Cookies), 
                         TimeSpan.FromMinutes(2)))
 	
-	OAuth2WebFacade<Facebook> oauth2 = new OAuth2WebFacade<Facebook>(
+	OAuth2Web<Facebook> oauth2 = new OAuth2Web<Facebook>(
 		clientId, 
-		clientSecret, 
-		userId,
+		callbackUri,
+		strategy); 
+
+
+	string consumerKey = "YOUR CONSUMER KEY";
+	string consumerSecret = "YOUR CONSUMER SECRET";
+	string callbackUri = "HTTP://YOURCALLBACKURI";
+	OAuthSecurityStrategy strategy = new OAuthSecurityStrategy(
+                        new CookieCryptographicParameterRepository(
+	                        HttpContext.Response.Cookies), 
+                        TimeSpan.FromMinutes(2)))
+	
+	OAuth1Web<Twitter> oauth1 = new OAuth1Web<Twitter>(
+		consumerKey, 
+		consumerSecret,
 		callbackUri,
 		strategy); 
