@@ -37,7 +37,9 @@ To handle the callback to your server (assume this callback is an endpoint `Twit
     	string url = ControllerContext.HttpContext.Request.Url;
     		
         OAuth1Credentials credentials = await oauth
-			.GetAccessTokenAsync(url, userId)
+			.GetAccessTokenAsync(
+			    url, 
+			    userId)
 			.ConfigureAwait(false);
 		
         //you've got the credentials!
@@ -85,7 +87,10 @@ To handle the callback to your server (assume this callback is an endpoint `Face
         Uri url = ControllerContext.HttpContext.Request.Url;
         	
         OAuth2Credentials credentials = await oauth
-			.GetAccessTokenAsync(url, userId, clientSecret)
+			.GetAccessTokenAsync(
+			    url, 
+			    userId, 
+			    clientSecret)
 			.ConfigureAwait(false);
 		
         //you've got the credentials!
