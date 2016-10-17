@@ -54,11 +54,10 @@ The 'code' workflow can also be used in the event a long lived access token is d
 		
         OAuth2App<Facebook> oauth2 = new OAuth2App<Facebook>(
 			clientId, 
-			clientSecret, 
 			callbackUri);
 		
         OAuth2Credentials credentials = await oauth2
-			.GetCredentialsAsync()
+			.GetCredentialsAsync(clientSecret)
 			.ConfigureAwait(false);
     }
 
