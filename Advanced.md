@@ -11,7 +11,6 @@ In some mobile device situations a dedicated browser (Chrome on Android, Safari 
 
 		OAuth2App<Facebook> oauth2 = new OAuth2App<Facebook>(
 			clientId, 
-			clientSecret, 
 			callbackUri,
             AuthenticationInterfaceEnum.Dedicated);
 
