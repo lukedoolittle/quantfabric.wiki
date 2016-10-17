@@ -24,23 +24,20 @@ To handle the callback to your server (assume this callback is an endpoint `Twit
     public async Task<ActionResult> TwitterCallback()
     {
 
-        string clientId = "YOUR CLIENT ID";
-        string clientSecret = "YOUR CLIENT SECRET";
+        string consumerKey = "YOUR CONSUMER KEY";
+        string consumerSecret = "YOUR CONSUMER SECRET";
         string callbackUri = "HTTP://YOURCALLBACKURI";
         
         OAuth1Web<Twitter> oauth = new OAuth1Web<Twitter>(
-			clientId, 
-			clientSecret,
+			consumerKey, 
+			consumerSecret,
 			callbackUri);
 	
     	string userId = Request.Cookies["userId"];
     	string url = ControllerContext.HttpContext.Request.Url;
-        
-    	OAuth1Credentials intermediateCredentials = oauth
-			.ParseAndValidateCallback(url, userId);
     		
         OAuth1Credentials credentials = await oauth
-			.GetAccessTokenAsync(intermediateCredentials, userId)
+			.GetAccessTokenAsync(url, userId)
 			.ConfigureAwait(false);
 		
         //you've got the credentials!
@@ -82,17 +79,13 @@ To handle the callback to your server (assume this callback is an endpoint `Face
 		
         OAuth2Web<Facebook> oauth = new OAuth2Web<Facebook>(
 			clientId, 
-			clientSecret, 
 			callbackUri);
 
         string userId = Request.Cookies["userId"]?.Value;
         Uri url = ControllerContext.HttpContext.Request.Url;
-        
-        OAuth2Credentials intermediateCredentials = oauth
-			.ParseAndValidateCallback(url, userId);
-		
+        	
         OAuth2Credentials credentials = await oauth
-			.GetAccessTokenAsync(intermediateCredentials, clientSecret)
+			.GetAccessTokenAsync(url, userId, clientSecret)
 			.ConfigureAwait(false);
 		
         //you've got the credentials!
