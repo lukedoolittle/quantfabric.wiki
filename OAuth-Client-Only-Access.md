@@ -16,7 +16,7 @@ To obtain an access token when the owner of the application is also the owner of
     string privateKey = "PRIVATE_KEY";
     string clientEmail = "CLIENTEMAIL@SOMEHOST.COM";
 
-    OAuth2JsonWebToken<GoogleAnalytics> token = await new OAuth2JsonWebToken<GoogleAnalytics>(
+    OAuth2Assert<GoogleAnalytics> token = await new OAuth2Assert<GoogleAnalytics>(
             privateKey, 
             clientEmail)
         .AddScope<GoogleAnalyticsReports>()
