@@ -23,7 +23,6 @@ To handle the callback to your server (assume this callback is an endpoint `Twit
 
     public async Task<ActionResult> TwitterCallback()
     {
-
         string consumerKey = "YOUR CONSUMER KEY";
         string consumerSecret = "YOUR CONSUMER SECRET";
         string callbackUri = "HTTP://YOURCALLBACKURI";
@@ -51,9 +50,11 @@ To obtain the redirect url for authorization on the resource providers server:
 
     string clientId = "YOUR CLIENT ID";
     string callbackUri = "HTTP://YOURCALLBACKURI";
-	
+    string clientSecret = "YOUR CLIENT SECRET";
+
     OAuth2Web<Facebook> oauth = new OAuth2Web<Facebook>(
-		clientId,  
+		clientId, 
+		clientSecret, 
 		callbackUri);
 
     //some unique identifier stored in a cookie or session state
@@ -81,6 +82,7 @@ To handle the callback to your server (assume this callback is an endpoint `Face
 		
         OAuth2Web<Facebook> oauth = new OAuth2Web<Facebook>(
 			clientId, 
+			clientSecret,
 			callbackUri);
 
         string userId = Request.Cookies["userId"]?.Value;
@@ -89,8 +91,7 @@ To handle the callback to your server (assume this callback is an endpoint `Face
         OAuth2Credentials credentials = await oauth
 			.GetAccessTokenAsync(
 			    url, 
-			    userId, 
-			    clientSecret)
+			    userId)
 			.ConfigureAwait(false);
 		
         //you've got the credentials!
