@@ -55,48 +55,48 @@ In some mobile device situations a dedicated browser (Chrome on Android, Safari 
 			</intent-filter>
 		</activity>
 
-      [IntentFilter(new[] { Android.Content.Intent.ActionView },
-      Categories = new[] { Android.Content.Intent.CategoryDefault, Android.Content.Intent.CategoryBrowsable },
-      DataScheme = "CALLBACK_SCHEME_HERE")]
+		[IntentFilter(new[] { Android.Content.Intent.ActionView },
+		Categories = new[] { Android.Content.Intent.CategoryDefault, Android.Content.Intent.CategoryBrowsable },
+		DataScheme = "CALLBACK_SCHEME_HERE")]
       
 * Add a call to `Material.Framework.Platform.Current.Protocol(uri)` in the `OnActivityCreated()` method of your `MainApplication` class
 
-      public void OnActivityCreated(Activity activity, Bundle savedInstanceState)
-      {
-          Material.Framework.Platform.Current.Context = activity;
+		public void OnActivityCreated(Activity activity, Bundle savedInstanceState)
+		{
+		    Material.Framework.Platform.Current.Context = activity;
 
-          var data = activity.Intent?.Data;
-          if (data != null)
-          {
-              Material.Framework.Platform.Current.Protocol(
-              new Uri(data.ToString()));
-          }
-      }
+		    var data = activity.Intent?.Data;
+		    if (data != null)
+		    {
+		        Material.Framework.Platform.Current.Protocol(
+		        new Uri(data.ToString()));
+		    }
+		}
 
 <b><i>iOS</i></b>
 
 * Specify a URL scheme in the Info.plist
 
-      <key>CFBundleURLTypes</key>
-      <array>
-          <dict>
-              <key>CFBundleURLName</key>
-              <string>SOME_NAME</string>
-              <key>CFBundleURLSchemes</key>
-              <array>
-                  <string>CALLBACK_SCHEME_HERE</string>
-              </array>
-          </dict>
-      </array>
+		<key>CFBundleURLTypes</key>
+		<array>
+		    <dict>
+		    <key>CFBundleURLName</key>
+		    <string>SOME_NAME</string>
+		    <key>CFBundleURLSchemes</key>
+		    <array>
+		        <string>CALLBACK_SCHEME_HERE</string>
+		    </array>
+		    </dict>
+		</array>
 
 * Add a call to `Material.Framework.Platform.Current.Protocol(uri)` in the `OpenUrl()` method of your `AppDelegate` class 
 
-      public override bool OpenUrl(UIApplication app, NSUrl url, NSDictionary options)
-      {
-          Material.Framework.Platform.Current.Protocol(url);
-          return true;
-      }
-        
+		public override bool OpenUrl(UIApplication app, NSUrl url, NSDictionary options)
+		{
+		    Material.Framework.Platform.Current.Protocol(url);
+		    return true;
+		}
+
 ### <a name="advanced_security"></a> Creating your own security parameter repository
 During an oauth workflow a `InMemoryCryptographicParameterRepository` object is used to store parameters exchanged with the resource provider for security reasons (the "state" parameter for OAuth2, and "oauth_token" and "oauth_secret" for OAuth1). This implementation stores the generated parameters in a static variable in the current app domain. This is problematic in a multi-server scenario without sticky sessions. To remedy this create an implementation of `ICryptographicParameterRepository` that utilizes some other mechanism of storing the parameters (database session cache, cookies, etc). For example:
 
