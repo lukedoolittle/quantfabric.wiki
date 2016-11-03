@@ -1,3 +1,8 @@
+# On Device
+* Android Step Detector/Counter(http://motzcod.es/post/82515321689/part-1-my-stepcounter-android-step-sensors) and iOS [CoreMotion](https://developer.xamarin.com/recipes/ios/input/accelerometer/use_coremotion_with_accelerometer/)
+* iOS [HealthKit](https://developer.xamarin.com/guides/ios/platform_features/introduction_to_healthkit/) integration
+* Android [Google Fit](https://developer.xamarin.com/samples/monodroid/google-services/Fitness/BasicSensorsApi/) integration
+
 # Social
 * Snapchat (nonpublic)
 * Vine (nonpublic)
