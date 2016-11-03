@@ -1,9 +1,9 @@
 # Social
 * Snapchat (nonpublic)
 * Vine (nonpublic)
-*** Flickr**
+* Flickr
 * Meetup
-*** Github**
+* Github
 * Reddit
 
 # Health
