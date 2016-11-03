@@ -6,6 +6,11 @@
 * Github
 * Reddit
 
+# Storage
+* Dropbox
+* Firebase
+* Azure DocumentDb / BlobStorage
+
 # Health
 * My Fitness Pal (nonpublic)
 * Under Armor
@@ -44,6 +49,10 @@
 * Shazaam
 * Api.ai
 * Alexa Voice Services
+* Google Prediction
+* Alchemy
+* Amazon Machine Learning
+* Watson
 
 # Other
 * Uber (non public)
