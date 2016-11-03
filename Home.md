@@ -12,5 +12,5 @@
 * [Advanced Topics](https://github.com/lukedoolittle/quantfabric/wiki/Advanced)
 
 # Updating
-* [APIs To Consume](https://github.com/lukedoolittle/quantfabric/wiki/API-Resource-Providers-to-Implement)
+* [Resource Providers To Consume](https://github.com/lukedoolittle/quantfabric/wiki/API-Resource-Providers-to-Implement)
 * [Tech Debt](https://github.com/lukedoolittle/quantfabric/wiki/Large-Scale-Tech-Debt)
