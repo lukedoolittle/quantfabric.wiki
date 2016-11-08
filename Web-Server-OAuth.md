@@ -41,7 +41,15 @@ To handle the callback to your server (assume this callback is an endpoint `Twit
 			    userId)
 			.ConfigureAwait(false);
 		
-        //you've got the credentials!
+        if (credentials.IsErrorResult)
+        {
+            //user declined permissions
+        }
+        else
+        {
+            //you've got valid credentials!!!
+        }
+
         return RedirectToAction("SOMEREDIRECTPAGE"); 
     }
 
@@ -94,7 +102,15 @@ To handle the callback to your server (assume this callback is an endpoint `Face
 			    userId)
 			.ConfigureAwait(false);
 		
-        //you've got the credentials!
+        if (credentials.IsErrorResult)
+        {
+            //user declined permissions
+        }
+        else
+        {
+            //you've got valid credentials!!!
+        }
+
         return RedirectToAction("SOMEREDIRECTPAGE"); 
     }
 
