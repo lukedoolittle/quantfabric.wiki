@@ -17,6 +17,15 @@ When creating your app with the resource provider use localhost as the callback 
         OAuth1Credentials credentials = await oauth1
 			.GetCredentialsAsync()
 			.ConfigureAwait(false);
+
+        if (credentials.IsErrorResult)
+        {
+            //user declined permissions
+        }
+        else
+        {
+            //you've got valid credentials!!!
+        }
     }
 
 ## <a name="oauth2_app"></a> OAuth2
@@ -34,6 +43,15 @@ When creating your app with the resource provider use localhost as the callback 
         OAuth2Credentials credentials = await oauth2
 			.GetCredentialsAsync()
 			.ConfigureAwait(false);
+
+        if (credentials.IsErrorResult)
+        {
+            //user declined permissions
+        }
+        else
+        {
+            //you've got valid credentials!!!
+        }
     }
 
 For subsequent requests of protected resource add scopes for each request type. For example:
@@ -59,6 +77,15 @@ The 'code' workflow can also be used in the event a long lived access token is d
         OAuth2Credentials credentials = await oauth2
 			.GetCredentialsAsync(clientSecret)
 			.ConfigureAwait(false);
+
+        if (credentials.IsErrorResult)
+        {
+            //user declined permissions
+        }
+        else
+        {
+            //you've got valid credentials!!!
+        }
     }
 
 ## <a name="oauth2_refresh"></a> OAuth2 Refresh Token
