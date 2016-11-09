@@ -5,18 +5,18 @@
 * Tumblr
 
 ## <a name="oauth2_providers"></a> List of OAuth2 Providers
-* Facebook (token expires, no refresh token provided)
-* Fitbit (token expires, refresh token provided)
-* Foursquare (token does not expire)
-* [Google](#google) (token expires, refresh token provided)
-* LinkedIn (token does not expire)
-* [Rescuetime](#rescuetime) (token does not expire)
-* Runkeeper (token does not expire)
-* Spotify (token expires, refresh token provided)
-* TwentyThreeAndMe (token expires, refresh token provided)
-* [Pinterest](#pinterest) (token does not expire)
-* Instagram (token does not expire)
-* Amazon (token expires, refresh token provided)
+* [Google](#google)
+* Spotify
+* Amazon
+* Fitbit
+* TwentyThreeAndMe
+* Facebook
+* Foursquare
+* LinkedIn
+* Runkeeper
+* [Pinterest](#pinterest)
+* Instagram
+* [Rescuetime](#rescuetime)
 
 ## List of Requests
 * FacebookFeed
