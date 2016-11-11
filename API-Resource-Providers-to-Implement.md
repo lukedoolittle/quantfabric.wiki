@@ -8,11 +8,17 @@
 * Flickr
 * Vimeo
 * Eventbrite
+* Yammer
+* Wordpress
+* Xing
+* Behance
+* Viadeo
 
 # Coding
 
 * Bitbucket
 * Github
+* Basecamp
 
 # Health
 
@@ -48,6 +54,10 @@
 * Yahoo Stocks
 * Buxfer
 * Viadeo
+* Paypal
+* Dwolla
+* Shopify
+* Xero
 
 # Dating
 
@@ -57,12 +67,32 @@
 
 * eBay
 
-# Other
+# Machine Learning
 
 * Api.ai
 * Alexa Voice Services
 * Echonest
+* AWS
+
+# Online Storage
+
+* Box
+* Dropbox
+* Evernote
+
+# Foreign
+
+* Baidu
+* Renren
+* VKontakte
+* Weibo
+* Yandex
+* Plurk
+
+# Other
+
 * Weather Service
-* Uber (non public)
-* Tesla (non public)
-* Paypal
+* Goodreads
+* Miicard
+* Bitly
+* DeviantArt
