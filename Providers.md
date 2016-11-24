@@ -1,10 +1,10 @@
-## <a name="oauth1_providers"></a> List of OAuth1 Providers
+## <a name="oauth1_providers"></a> OAuth1 Providers Supported
 * Twitter
 * Fatsecret
 * Withings
 * Tumblr
 
-## <a name="oauth2_providers"></a> List of OAuth2 Providers
+## <a name="oauth2_providers"></a> OAuth2 Providers Supported
 * [Google](#google)
 * Spotify
 * Amazon
@@ -18,7 +18,17 @@
 * Instagram
 * [Rescuetime](#rescuetime)
 
-## List of Requests
+## <a name="openid_providers"></a> OpenId Connect Providers Supported
+* Google
+* Yahoo
+
+## <a name="identity_providers"></a> Identity Providers Supported
+* Facebook
+* Twitter
+* Fitbit
+* Google
+
+## Resource Requests Supported
 * FacebookFeed
 * FacebookEvent
 * FacebookFriend
