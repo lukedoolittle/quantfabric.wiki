@@ -71,6 +71,7 @@
 
 * Api.ai
 * Alexa Voice Services
+* Amazon Lex
 * Echonest
 * AWS
 
