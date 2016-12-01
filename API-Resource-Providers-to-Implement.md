@@ -1,6 +1,6 @@
 # OpenId
 
-* Microsoft (https://docs.microsoft.com/en-us/azure/active-directory/active-directory-token-and-claims)
+* [Microsoft](https://docs.microsoft.com/en-us/azure/active-directory/active-directory-token-and-claims)
 
 # Social
 
@@ -65,7 +65,7 @@
 
 # Dating
 
-* Tinder (non public, https://github.com/brianhama/tinder)
+* [Tinder](https://github.com/brianhama/tinder), not public
 
 # Shopping
 
