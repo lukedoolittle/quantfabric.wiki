@@ -1,3 +1,7 @@
+# OpenId
+
+* Microsoft (https://docs.microsoft.com/en-us/azure/active-directory/active-directory-token-and-claims)
+
 # Social
 
 * Snapchat (nonpublic)
