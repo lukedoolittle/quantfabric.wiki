@@ -97,6 +97,7 @@
 # Other
 
 * Weather Service
+* Factual
 * Goodreads
 * Miicard
 * Bitly
