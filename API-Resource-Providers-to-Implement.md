@@ -17,17 +17,26 @@
 * Xing
 * Behance
 * Viadeo
+* Evernote
+* Twitch
 
 # Coding
 
 * Bitbucket
 * Github
 * Basecamp
+* Stackexchange
+* Trello
 
 # Health
 
 * My Fitness Pal (nonpublic)
 * Under Armor
+* Mapmyfitness
+* Jawbone
+* Strava
+* Dailymile
+* Dailymotion
 
 # Sleep
 
@@ -62,6 +71,9 @@
 * Dwolla
 * Shopify
 * Xero
+* Stripe
+* Square
+* Paymill
 
 # Dating
 
