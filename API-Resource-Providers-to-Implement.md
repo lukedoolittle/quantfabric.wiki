@@ -4,11 +4,11 @@
 
 # Social
 
-* Snapchat (nonpublic)
-* Vine (nonpublic)
 * Flickr
 * Meetup
 * Reddit
+* Snapchat (nonpublic)
+* Vine (nonpublic)
 * Flickr
 * Vimeo
 * Eventbrite
@@ -17,26 +17,38 @@
 * Xing
 * Behance
 * Viadeo
-* Evernote
 * Twitch
+* 500px
+* Cheddar
+
+# Productivity
+
+* Feedly
+* Tripit
+* Stockwits
 
 # Coding
 
-* Bitbucket
 * Github
-* Basecamp
+* Bitbucket
 * Stackexchange
-* Trello
+* Assembla
+* Ohloh
+
+# Hosting
+
+* Heroku
+* Digital Ocean
 
 # Health
 
-* My Fitness Pal (nonpublic)
-* Under Armor
 * Mapmyfitness
-* Jawbone
 * Strava
 * Dailymile
 * Dailymotion
+* My Fitness Pal (nonpublic)
+* Under Armor
+* Jawbone
 
 # Sleep
 
@@ -44,10 +56,11 @@
 
 # Communications
 
-* Google Voice (nonpublic)
-* Meerkat
 * Slack
+* Meerkat
+* Google Voice (nonpublic)
 * Twilio
+* Intercom
 
 # Locations
 
@@ -57,23 +70,25 @@
 
 # Music
 
+* Echonest
 * Pandora RSS
 * Google Music (nonpublic)
-* Echonest
 * Shazaam
+* Mixcloud
+* Soundcloud
+* Deezer
 
 # Money / Career
 
+* Stripe
+* Paymill
 * Yahoo Stocks
 * Buxfer
 * Viadeo
 * Paypal
 * Dwolla
-* Shopify
-* Xero
-* Stripe
 * Square
-* Paymill
+* Coinbase
 
 # Dating
 
@@ -82,19 +97,21 @@
 # Shopping
 
 * eBay
+* Shopify
 
 # Machine Learning
 
+* Amazon Lex
+* Amazon AI
+* Azure AI
 * Api.ai
 * Alexa Voice Services
-* Amazon Lex
-* Echonest
-* AWS
 
 # Online Storage
 
-* Box
+* Firebase
 * Dropbox
+* Box
 * Evernote
 
 # Foreign
@@ -106,11 +123,40 @@
 * Yandex
 * Plurk
 
+# Work / Enterprise
+
+* Basecamp
+* Zendesk
+* Yesmail
+* Trello
+* Mailchimp
+* Behance
+* Bitly
+* Mailup
+* Buffer
+* Podio
+* Surveygizmo
+* Miso
+* Nuxeo
+* Asana
+* Drip
+* Disqus
+* Flowdock
+* Nimble
+* Quip
+* Socrata
+* Campaign Monitor
+* Constant Contact
+* Vertical Response
+* Stormz
+* Traxo
+* Xero
+
 # Other
 
-* Weather Service
 * Factual
+* Weather Underground
 * Goodreads
 * Miicard
-* Bitly
 * DeviantArt
+* Family Search
