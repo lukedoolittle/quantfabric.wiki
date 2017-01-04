@@ -7,7 +7,7 @@
 ## <a name="oauth2_providers"></a> OAuth2 Providers Supported
 * [Google](#google)
 * Spotify
-* Amazon
+* [Amazon](#amazon)
 * Fitbit
 * TwentyThreeAndMe
 * Facebook
@@ -71,6 +71,18 @@
 * [Create a Request](#advanced_request)
 
 ## Provider Specific Notes
+### <a name="amazon"></a> Amazon
+To allow for a secure mobile workflow you will need to populate the information for an iOS app in the "iOS Settings" section of your application in the Amazon portal. Then you will need to add a custom url scheme to your application of the form `amzn-BUNDLEID` where BUNDLEID is the Bundle Identifier you entered in the iOS Settings section. For example if you entered the Bundle ID as `myapp` the custom url scheme for your app would be `amzn-myapp`. In addition you will need to use the given API Key to populate the `OAuth2App` constructor arguments. If you copy the API Key from the Amazon portal you can use the following snippet to get credentials.
+
+    JsonWebToken credentialToken = "YOUR API KEY".ToWebToken();
+
+    OAuth2Credentials credentials = await new OAuth2App<Amazon>(
+            credentialToken.Claims.ClientId,
+            credentialToken.Claims.GetAmazonCallbackUri())
+        .AddScope<AmazonProfile>()
+        .GetCredentialsAsync()
+        .ConfigureAwait(false);
+
 ### <a name="rescuetime"></a> Rescuetime
 Since rescuetime requires an HTTPS endpoint and the current HttpServer implementation does not handle HTTPS an error occurs when the Rescuetime callback request is hit when using a desktop workflow. The current workaround is for the user to manually update the url in the browser window, changing HTTPS into HTTP and then hitting 'return'.
 
