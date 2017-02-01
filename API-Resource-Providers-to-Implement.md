@@ -109,6 +109,7 @@
 
 # Online Storage
 
+* Azure Storage
 * Firebase
 * Dropbox
 * Box
