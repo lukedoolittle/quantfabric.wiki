@@ -18,6 +18,9 @@
 * Instagram
 * [Rescuetime](#rescuetime)
 
+## <a name="basic_auth_providers"></a> Basic Auth Providers Supported
+* Xamarin Insights
+
 ## <a name="openid_providers"></a> OpenId Connect Providers Supported
 * Google
 * Yahoo
@@ -68,6 +71,11 @@
 * PinterestLikes
 * TumblrLikes
 * AmazonProfile
+* XamarinInsightsUsers
+* XamarinInsightsSessions
+* XamarinInsightsEvents
+* AzureTableStorageQuery
+* AzureTableStorageNonQuery
 * [Create a Request](#advanced_request)
 
 ## Provider Specific Notes
