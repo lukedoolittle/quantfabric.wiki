@@ -11,15 +11,12 @@ To obtain the redirect url for authorization on the resource providers server:
 		consumerKey, 
 		consumerSecret, 
 		callbackUri);
-
-    //some unique identifier stored in a cookie or session state
-    string userId = "SOMEUSERID";  
     
     Uri twitterLoginEndpoint = await oauth
-		.GetAuthorizationUriAsync(userId)
+		.GetAuthorizationUriAsync()
 		.ConfigureAwait(false);
 
-To handle the callback to your server (assume this callback is an endpoint `TwitterCallback` within an .NET MVC `Controller` and that the userId is stored in a cookie):
+To handle the callback to your server (assume this callback is an endpoint `TwitterCallback` within an .NET MVC `Controller`):
 
     public async Task<ActionResult> TwitterCallback()
     {
@@ -32,13 +29,10 @@ To handle the callback to your server (assume this callback is an endpoint `Twit
 			consumerSecret,
 			callbackUri);
 	
-    	string userId = Request.Cookies["userId"];
     	string url = ControllerContext.HttpContext.Request.Url;
     		
         OAuth1Credentials credentials = await oauth
-			.GetAccessTokenAsync(
-			    url, 
-			    userId)
+			.GetAccessTokenAsync(url)
 			.ConfigureAwait(false);
 		
         if (credentials.IsErrorResult)
@@ -64,12 +58,9 @@ To obtain the redirect url for authorization on the resource providers server:
 		clientId, 
 		clientSecret, 
 		callbackUri);
-
-    //some unique identifier stored in a cookie or session state
-    string userId = "SOMEUSERID";  
     
     Uri facebookLoginEndpoint = await oauth
-		.GetAuthorizationUriAsync(userId)
+		.GetAuthorizationUriAsync()
 		.ConfigureAwait(false);
 
 If you want to make a subsequent request for a protected resource add scopes for each request you intend to make. For example:
@@ -77,10 +68,10 @@ If you want to make a subsequent request for a protected resource add scopes for
     Uri facebookLoginEndpoint = await oauth
 		.AddScope<FacebookFeed>()
 		.AddScope<FacebookFriend>()
-		.GetAuthorizationUriAsync(userId)
+		.GetAuthorizationUriAsync()
 		.ConfigureAwait(false);
 
-To handle the callback to your server (assume this callback is an endpoint `FacebookCallback` within an .NET MVC `Controller` and that the userId is stored in a cookie):
+To handle the callback to your server (assume this callback is an endpoint `FacebookCallback` within an .NET MVC `Controller`):
 
     public async Task<ActionResult> FacebookCallback()
     {
@@ -93,13 +84,10 @@ To handle the callback to your server (assume this callback is an endpoint `Face
 			clientSecret,
 			callbackUri);
 
-        string userId = Request.Cookies["userId"]?.Value;
         Uri url = ControllerContext.HttpContext.Request.Url;
         	
         OAuth2Credentials credentials = await oauth
-			.GetAccessTokenAsync(
-			    url, 
-			    userId)
+			.GetAccessTokenAsync(url)
 			.ConfigureAwait(false);
 		
         if (credentials.IsErrorResult)
